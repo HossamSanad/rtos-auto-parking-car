@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = 'build/mega_vehicle.ino.hex'
+elf = 'build/mega_vehicle.ino.elf'

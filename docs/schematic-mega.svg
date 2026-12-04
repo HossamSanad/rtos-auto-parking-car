@@ -1,0 +1,288 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1440' height='1360' viewBox='0 0 1440 1360'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='40' y='36' font-size='22' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Vehicle controller: Arduino Mega 2560</text>
+<text x='40' y='60' font-size='13' text-anchor='start' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Block-level wiring of the firmware in this repository.</text>
+<rect x='580' y='86' width='280' height='1136' rx='10' fill='#e3f2fd' stroke='#0d47a1' stroke-width='2'/>
+<text x='720.0' y='112' font-size='16' text-anchor='middle' fill='#0d47a1' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Arduino Mega 2560</text>
+<rect x='40' y='86' width='300' height='158' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='40' y='86' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='52' y='105' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>HC-SR04 front</text>
+<text x='52' y='122' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>seen in the photos, front edge</text>
+<text x='330' y='151.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>VCC</text>
+<circle cx='340' cy='147.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='147.0' x2='366' y2='147.0' stroke='#c62828' stroke-width='2'/>
+<rect x='366' y='138.0' width='28' height='18' rx='4' fill='#c62828'/><text x='380.0' y='151.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<text x='330' y='177.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Trig</text>
+<circle cx='340' cy='173.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='173.0' x2='580' y2='173.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='330' y='203.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Echo</text>
+<circle cx='340' cy='199.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='199.0' x2='580' y2='199.0' stroke='#2e7d32' stroke-width='2.5'/>
+<text x='460.0' y='190.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>INT4</text>
+<text x='330' y='229.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<circle cx='340' cy='225.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='225.0' x2='366' y2='225.0' stroke='#212121' stroke-width='2'/>
+<rect x='366' y='216.0' width='36' height='18' rx='4' fill='#212121'/><text x='384.0' y='229.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<rect x='40' y='262' width='300' height='158' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='40' y='262' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='52' y='281' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>HC-SR04 rear</text>
+<text x='52' y='298' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>rear edge</text>
+<text x='330' y='327.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>VCC</text>
+<circle cx='340' cy='323.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='323.0' x2='366' y2='323.0' stroke='#c62828' stroke-width='2'/>
+<rect x='366' y='314.0' width='28' height='18' rx='4' fill='#c62828'/><text x='380.0' y='327.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<text x='330' y='353.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Trig</text>
+<circle cx='340' cy='349.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='349.0' x2='580' y2='349.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='330' y='379.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Echo</text>
+<circle cx='340' cy='375.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='375.0' x2='580' y2='375.0' stroke='#2e7d32' stroke-width='2.5'/>
+<text x='460.0' y='366.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>INT5</text>
+<text x='330' y='405.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<circle cx='340' cy='401.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='401.0' x2='366' y2='401.0' stroke='#212121' stroke-width='2'/>
+<rect x='366' y='392.0' width='36' height='18' rx='4' fill='#212121'/><text x='384.0' y='405.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<rect x='40' y='438' width='300' height='158' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='40' y='438' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='52' y='457' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>HC-SR04 left side</text>
+<text x='52' y='474' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>left side</text>
+<text x='330' y='503.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>VCC</text>
+<circle cx='340' cy='499.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='499.0' x2='366' y2='499.0' stroke='#c62828' stroke-width='2'/>
+<rect x='366' y='490.0' width='28' height='18' rx='4' fill='#c62828'/><text x='380.0' y='503.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<text x='330' y='529.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Trig</text>
+<circle cx='340' cy='525.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='525.0' x2='580' y2='525.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='330' y='555.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Echo</text>
+<circle cx='340' cy='551.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='551.0' x2='580' y2='551.0' stroke='#2e7d32' stroke-width='2.5'/>
+<text x='460.0' y='542.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>INT3</text>
+<text x='330' y='581.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<circle cx='340' cy='577.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='577.0' x2='366' y2='577.0' stroke='#212121' stroke-width='2'/>
+<rect x='366' y='568.0' width='36' height='18' rx='4' fill='#212121'/><text x='384.0' y='581.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<rect x='40' y='614' width='300' height='158' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='40' y='614' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='52' y='633' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>HC-SR04 right side</text>
+<text x='52' y='650' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>seen in the photos, front right corner</text>
+<text x='330' y='679.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>VCC</text>
+<circle cx='340' cy='675.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='675.0' x2='366' y2='675.0' stroke='#c62828' stroke-width='2'/>
+<rect x='366' y='666.0' width='28' height='18' rx='4' fill='#c62828'/><text x='380.0' y='679.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<text x='330' y='705.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Trig</text>
+<circle cx='340' cy='701.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='701.0' x2='580' y2='701.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='330' y='731.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Echo</text>
+<circle cx='340' cy='727.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='727.0' x2='580' y2='727.0' stroke='#2e7d32' stroke-width='2.5'/>
+<text x='460.0' y='718.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>INT2</text>
+<text x='330' y='757.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<circle cx='340' cy='753.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='753.0' x2='366' y2='753.0' stroke='#212121' stroke-width='2'/>
+<rect x='366' y='744.0' width='36' height='18' rx='4' fill='#212121'/><text x='384.0' y='757.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<rect x='40' y='790' width='300' height='132' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='40' y='790' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='52' y='809' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>SG90 servo (wiper)</text>
+<text x='52' y='826' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>seen in the photos, front left</text>
+<text x='330' y='855.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>V+ (red)</text>
+<circle cx='340' cy='851.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='851.0' x2='366' y2='851.0' stroke='#c62828' stroke-width='2'/>
+<rect x='366' y='842.0' width='28' height='18' rx='4' fill='#c62828'/><text x='380.0' y='855.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<text x='330' y='881.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Signal (orange)</text>
+<circle cx='340' cy='877.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='877.0' x2='580' y2='877.0' stroke='#e65100' stroke-width='2.5'/>
+<text x='330' y='907.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND (brown)</text>
+<circle cx='340' cy='903.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='903.0' x2='366' y2='903.0' stroke='#212121' stroke-width='2'/>
+<rect x='366' y='894.0' width='36' height='18' rx='4' fill='#212121'/><text x='384.0' y='907.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<rect x='40' y='940' width='300' height='132' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='40' y='940' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='52' y='959' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Raindrop sensor module</text>
+<text x='52' y='976' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>seen in the photos, rear left</text>
+<text x='330' y='1005.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>VCC</text>
+<circle cx='340' cy='1001.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='1001.0' x2='366' y2='1001.0' stroke='#c62828' stroke-width='2'/>
+<rect x='366' y='992.0' width='28' height='18' rx='4' fill='#c62828'/><text x='380.0' y='1005.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<text x='330' y='1031.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>AO</text>
+<circle cx='340' cy='1027.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='1027.0' x2='580' y2='1027.0' stroke='#6a1b9a' stroke-width='2.5'/>
+<text x='460.0' y='1018.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>falls when wet</text>
+<text x='330' y='1057.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<circle cx='340' cy='1053.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='1053.0' x2='366' y2='1053.0' stroke='#212121' stroke-width='2'/>
+<rect x='366' y='1044.0' width='36' height='18' rx='4' fill='#212121'/><text x='384.0' y='1057.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<rect x='40' y='1090' width='300' height='132' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='40' y='1090' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='52' y='1109' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Water level sensor (fuel)</text>
+<text x='52' y='1126' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>on the parts list</text>
+<text x='330' y='1155.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>+</text>
+<circle cx='340' cy='1151.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='1151.0' x2='366' y2='1151.0' stroke='#c62828' stroke-width='2'/>
+<rect x='366' y='1142.0' width='28' height='18' rx='4' fill='#c62828'/><text x='380.0' y='1155.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<text x='330' y='1181.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>S</text>
+<circle cx='340' cy='1177.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='1177.0' x2='580' y2='1177.0' stroke='#6a1b9a' stroke-width='2.5'/>
+<text x='460.0' y='1168.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>100 kΩ to GND</text>
+<text x='330' y='1207.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>−</text>
+<circle cx='340' cy='1203.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='1203.0' x2='366' y2='1203.0' stroke='#212121' stroke-width='2'/>
+<rect x='366' y='1194.0' width='36' height='18' rx='4' fill='#212121'/><text x='384.0' y='1207.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<rect x='1100' y='86' width='300' height='314' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='1100' y='86' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='1112' y='105' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>L298N dual H-bridge</text>
+<text x='1112' y='122' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>red driver board seen in the photos</text>
+<text x='1110' y='151.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>ENA</text>
+<circle cx='1100' cy='147.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='147.0' x2='860' y2='147.0' stroke='#e65100' stroke-width='2.5'/>
+<text x='980.0' y='138.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>left speed</text>
+<text x='1110' y='177.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>IN1</text>
+<circle cx='1100' cy='173.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='173.0' x2='860' y2='173.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='1110' y='203.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>IN2</text>
+<circle cx='1100' cy='199.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='199.0' x2='860' y2='199.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='1110' y='229.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>IN3</text>
+<circle cx='1100' cy='225.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='225.0' x2='860' y2='225.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='1110' y='255.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>IN4</text>
+<circle cx='1100' cy='251.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='251.0' x2='860' y2='251.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='1110' y='281.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>ENB</text>
+<circle cx='1100' cy='277.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='277.0' x2='860' y2='277.0' stroke='#e65100' stroke-width='2.5'/>
+<text x='980.0' y='268.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>right speed</text>
+<text x='1110' y='307.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>OUT1 / OUT2</text>
+<circle cx='1100' cy='303.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='303.0' x2='1074' y2='303.0' stroke='#78909c' stroke-width='2' stroke-dasharray='5 3'/>
+<text x='1068' y='307.5' font-size='12' text-anchor='end' fill='#37474f' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>2 left DC motors</text>
+<text x='1110' y='333.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>OUT3 / OUT4</text>
+<circle cx='1100' cy='329.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='329.0' x2='1074' y2='329.0' stroke='#78909c' stroke-width='2' stroke-dasharray='5 3'/>
+<text x='1068' y='333.5' font-size='12' text-anchor='end' fill='#37474f' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>2 right DC motors</text>
+<text x='1110' y='359.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>motor supply</text>
+<circle cx='1100' cy='355.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='355.0' x2='1074' y2='355.0' stroke='#c62828' stroke-width='2'/>
+<rect x='1030' y='346.0' width='44' height='18' rx='4' fill='#c62828'/><text x='1052.0' y='359.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>VBAT</text>
+<text x='1110' y='385.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<circle cx='1100' cy='381.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='381.0' x2='1074' y2='381.0' stroke='#212121' stroke-width='2'/>
+<rect x='1038' y='372.0' width='36' height='18' rx='4' fill='#212121'/><text x='1056.0' y='385.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<rect x='1100' y='418' width='300' height='262' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='1100' y='418' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='1112' y='437' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>7-segment display (fuel 1-3)</text>
+<text x='1112' y='454' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>seen in the photos, on the breadboard</text>
+<text x='1110' y='483.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>a</text>
+<circle cx='1100' cy='479.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='479.0' x2='860' y2='479.0' stroke='#1565c0' stroke-width='2.5'/>
+<rect x='964.0' y='473.0' width='32' height='12' fill='#fff' stroke='#1565c0' stroke-width='2'/>
+<text x='980.0' y='470.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>220 Ω</text>
+<text x='1110' y='509.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>b</text>
+<circle cx='1100' cy='505.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='505.0' x2='860' y2='505.0' stroke='#1565c0' stroke-width='2.5'/>
+<rect x='964.0' y='499.0' width='32' height='12' fill='#fff' stroke='#1565c0' stroke-width='2'/>
+<text x='980.0' y='496.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>220 Ω</text>
+<text x='1110' y='535.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>c</text>
+<circle cx='1100' cy='531.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='531.0' x2='860' y2='531.0' stroke='#1565c0' stroke-width='2.5'/>
+<rect x='964.0' y='525.0' width='32' height='12' fill='#fff' stroke='#1565c0' stroke-width='2'/>
+<text x='980.0' y='522.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>220 Ω</text>
+<text x='1110' y='561.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>d</text>
+<circle cx='1100' cy='557.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='557.0' x2='860' y2='557.0' stroke='#1565c0' stroke-width='2.5'/>
+<rect x='964.0' y='551.0' width='32' height='12' fill='#fff' stroke='#1565c0' stroke-width='2'/>
+<text x='980.0' y='548.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>220 Ω</text>
+<text x='1110' y='587.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>e</text>
+<circle cx='1100' cy='583.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='583.0' x2='860' y2='583.0' stroke='#1565c0' stroke-width='2.5'/>
+<rect x='964.0' y='577.0' width='32' height='12' fill='#fff' stroke='#1565c0' stroke-width='2'/>
+<text x='980.0' y='574.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>220 Ω</text>
+<text x='1110' y='613.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>f</text>
+<circle cx='1100' cy='609.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='609.0' x2='860' y2='609.0' stroke='#1565c0' stroke-width='2.5'/>
+<rect x='964.0' y='603.0' width='32' height='12' fill='#fff' stroke='#1565c0' stroke-width='2'/>
+<text x='980.0' y='600.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>220 Ω</text>
+<text x='1110' y='639.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>g</text>
+<circle cx='1100' cy='635.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='635.0' x2='860' y2='635.0' stroke='#1565c0' stroke-width='2.5'/>
+<rect x='964.0' y='629.0' width='32' height='12' fill='#fff' stroke='#1565c0' stroke-width='2'/>
+<text x='980.0' y='626.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>220 Ω</text>
+<text x='1110' y='665.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>common</text>
+<circle cx='1100' cy='661.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='661.0' x2='1074' y2='661.0' stroke='#212121' stroke-width='2'/>
+<rect x='1038' y='652.0' width='36' height='18' rx='4' fill='#212121'/><text x='1056.0' y='665.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<rect x='1100' y='698' width='300' height='80' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='1100' y='698' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='1112' y='717' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>USB serial (commands, telemetry)</text>
+<text x='1112' y='734' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>USB cable seen in the photos</text>
+<text x='1110' y='763.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>9600 baud</text>
+<circle cx='1100' cy='759.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='759.0' x2='860' y2='759.0' stroke='#795548' stroke-width='2.5'/>
+<text x='980.0' y='750.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>F B L R S P</text>
+<circle cx='580' cy='173.0' r='4' fill='#1565c0'/>
+<text x='590' y='177.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D30</text>
+<circle cx='580' cy='199.0' r='4' fill='#2e7d32'/>
+<text x='590' y='203.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D2</text>
+<circle cx='580' cy='349.0' r='4' fill='#1565c0'/>
+<text x='590' y='353.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D31</text>
+<circle cx='580' cy='375.0' r='4' fill='#2e7d32'/>
+<text x='590' y='379.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D3</text>
+<circle cx='580' cy='525.0' r='4' fill='#1565c0'/>
+<text x='590' y='529.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D32</text>
+<circle cx='580' cy='551.0' r='4' fill='#2e7d32'/>
+<text x='590' y='555.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D18</text>
+<circle cx='580' cy='701.0' r='4' fill='#1565c0'/>
+<text x='590' y='705.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D33</text>
+<circle cx='580' cy='727.0' r='4' fill='#2e7d32'/>
+<text x='590' y='731.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D19</text>
+<circle cx='580' cy='877.0' r='4' fill='#e65100'/>
+<text x='590' y='881.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D9</text>
+<circle cx='580' cy='1027.0' r='4' fill='#6a1b9a'/>
+<text x='590' y='1031.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>A0</text>
+<circle cx='580' cy='1177.0' r='4' fill='#6a1b9a'/>
+<text x='590' y='1181.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>A1</text>
+<circle cx='860' cy='147.0' r='4' fill='#e65100'/>
+<text x='850' y='151.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D5</text>
+<circle cx='860' cy='173.0' r='4' fill='#1565c0'/>
+<text x='850' y='177.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D22</text>
+<circle cx='860' cy='199.0' r='4' fill='#1565c0'/>
+<text x='850' y='203.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D23</text>
+<circle cx='860' cy='225.0' r='4' fill='#1565c0'/>
+<text x='850' y='229.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D24</text>
+<circle cx='860' cy='251.0' r='4' fill='#1565c0'/>
+<text x='850' y='255.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D25</text>
+<circle cx='860' cy='277.0' r='4' fill='#e65100'/>
+<text x='850' y='281.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D6</text>
+<circle cx='860' cy='479.0' r='4' fill='#1565c0'/>
+<text x='850' y='483.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D38</text>
+<circle cx='860' cy='505.0' r='4' fill='#1565c0'/>
+<text x='850' y='509.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D39</text>
+<circle cx='860' cy='531.0' r='4' fill='#1565c0'/>
+<text x='850' y='535.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D40</text>
+<circle cx='860' cy='557.0' r='4' fill='#1565c0'/>
+<text x='850' y='561.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D41</text>
+<circle cx='860' cy='583.0' r='4' fill='#1565c0'/>
+<text x='850' y='587.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D42</text>
+<circle cx='860' cy='609.0' r='4' fill='#1565c0'/>
+<text x='850' y='613.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D43</text>
+<circle cx='860' cy='635.0' r='4' fill='#1565c0'/>
+<text x='850' y='639.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D44</text>
+<circle cx='860' cy='759.0' r='4' fill='#795548'/>
+<text x='850' y='763.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>USB</text>
+<text x='40' y='1262' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Wire colours</text>
+<line x1='140' y1='1258' x2='170' y2='1258' stroke='#e65100' stroke-width='3'/>
+<text x='176' y='1262' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>PWM output</text>
+<line x1='260' y1='1258' x2='290' y2='1258' stroke='#1565c0' stroke-width='3'/>
+<text x='296' y='1262' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>digital output</text>
+<line x1='408' y1='1258' x2='438' y2='1258' stroke='#2e7d32' stroke-width='3'/>
+<text x='444' y='1262' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>digital input (interrupt)</text>
+<line x1='633' y1='1258' x2='663' y2='1258' stroke='#6a1b9a' stroke-width='3'/>
+<text x='669' y='1262' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>analog input</text>
+<line x1='767' y1='1258' x2='797' y2='1258' stroke='#795548' stroke-width='3'/>
+<text x='803' y='1262' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>serial</text>
+<rect x='859' y='1249' width='28' height='18' rx='4' fill='#c62828'/><text x='873.0' y='1262.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<rect x='893' y='1249' width='36' height='18' rx='4' fill='#212121'/><text x='911.0' y='1262.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<text x='937' y='1262' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>power flags: join all pins with the same flag</text>
+<text x='40' y='1290' font-size='12.5' text-anchor='start' fill='#263238' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>• Power: VBAT is the battery pack beside the car. It feeds the L298N motor supply. The Mega is powered over USB or its VIN pin.</text>
+<text x='40' y='1310' font-size='12.5' text-anchor='start' fill='#263238' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>• All grounds are joined: Mega, L298N, battery and every module.</text>
+<text x='40' y='1330' font-size='12.5' text-anchor='start' fill='#263238' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>• D5 and D6 use Timer3 and Timer4. Timer5 belongs to the Servo library.</text>
+</svg>

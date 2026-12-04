@@ -1,0 +1,144 @@
+{
+  "_comment": "Single source for the wiring. gen_schematics.py draws the schematics, the pin tables and the Wokwi diagrams from this file. check_pins.py compares it with the config.h of each sketch. Pins were chosen in 2026; the photos only show which parts exist and roughly where they sit.",
+  "mega": {
+    "title": "Vehicle controller: Arduino Mega 2560",
+    "board": "Arduino Mega 2560",
+    "config": "firmware/mega_vehicle/config.h",
+    "left": [
+      {"id": "sonarFront", "name": "HC-SR04 front", "evidence": "seen in the photos, front edge",
+       "pins": [
+         {"pin": "VCC", "power": "5V"},
+         {"pin": "Trig", "board": "D30", "config": "PIN_SONAR_TRIG_FRONT", "kind": "digital-out", "wokwi": "sonarFront:TRIG"},
+         {"pin": "Echo", "board": "D2", "config": "PIN_SONAR_ECHO_FRONT", "kind": "digital-in", "note": "INT4", "wokwi": "sonarFront:ECHO"},
+         {"pin": "GND", "power": "GND"}]},
+      {"id": "sonarRear", "name": "HC-SR04 rear", "evidence": "rear edge",
+       "pins": [
+         {"pin": "VCC", "power": "5V"},
+         {"pin": "Trig", "board": "D31", "config": "PIN_SONAR_TRIG_REAR", "kind": "digital-out", "wokwi": "sonarRear:TRIG"},
+         {"pin": "Echo", "board": "D3", "config": "PIN_SONAR_ECHO_REAR", "kind": "digital-in", "note": "INT5", "wokwi": "sonarRear:ECHO"},
+         {"pin": "GND", "power": "GND"}]},
+      {"id": "sonarLeft", "name": "HC-SR04 left side", "evidence": "left side",
+       "pins": [
+         {"pin": "VCC", "power": "5V"},
+         {"pin": "Trig", "board": "D32", "config": "PIN_SONAR_TRIG_LEFT", "kind": "digital-out", "wokwi": "sonarLeft:TRIG"},
+         {"pin": "Echo", "board": "D18", "config": "PIN_SONAR_ECHO_LEFT", "kind": "digital-in", "note": "INT3", "wokwi": "sonarLeft:ECHO"},
+         {"pin": "GND", "power": "GND"}]},
+      {"id": "sonarRight", "name": "HC-SR04 right side", "evidence": "seen in the photos, front right corner",
+       "pins": [
+         {"pin": "VCC", "power": "5V"},
+         {"pin": "Trig", "board": "D33", "config": "PIN_SONAR_TRIG_RIGHT", "kind": "digital-out", "wokwi": "sonarRight:TRIG"},
+         {"pin": "Echo", "board": "D19", "config": "PIN_SONAR_ECHO_RIGHT", "kind": "digital-in", "note": "INT2", "wokwi": "sonarRight:ECHO"},
+         {"pin": "GND", "power": "GND"}]},
+      {"id": "servo", "name": "SG90 servo (wiper)", "evidence": "seen in the photos, front left",
+       "pins": [
+         {"pin": "V+ (red)", "power": "5V"},
+         {"pin": "Signal (orange)", "board": "D9", "config": "PIN_WIPER_SERVO", "kind": "pwm", "wokwi": "servo:PWM"},
+         {"pin": "GND (brown)", "power": "GND"}]},
+      {"id": "rain", "name": "Raindrop sensor module", "evidence": "seen in the photos, rear left",
+       "pins": [
+         {"pin": "VCC", "power": "5V"},
+         {"pin": "AO", "board": "A0", "config": "PIN_RAIN_SENSOR", "kind": "analog", "note": "falls when wet", "wokwi": "potRain:SIG"},
+         {"pin": "GND", "power": "GND"}]},
+      {"id": "water", "name": "Water level sensor (fuel)", "evidence": "on the parts list",
+       "pins": [
+         {"pin": "+", "power": "5V"},
+         {"pin": "S", "board": "A1", "config": "PIN_FUEL_SENSOR", "kind": "analog", "note": "100 kΩ to GND", "wokwi": "potWater:SIG"},
+         {"pin": "−", "power": "GND"}]}
+    ],
+    "right": [
+      {"id": "l298n", "name": "L298N dual H-bridge", "evidence": "red driver board seen in the photos",
+       "pins": [
+         {"pin": "ENA", "board": "D5", "config": "PIN_MOTOR_ENA", "kind": "pwm", "note": "left speed", "wokwi": "ledEna:A"},
+         {"pin": "IN1", "board": "D22", "config": "PIN_MOTOR_IN1", "kind": "digital-out", "wokwi": "ledIn1:A"},
+         {"pin": "IN2", "board": "D23", "config": "PIN_MOTOR_IN2", "kind": "digital-out", "wokwi": "ledIn2:A"},
+         {"pin": "IN3", "board": "D24", "config": "PIN_MOTOR_IN3", "kind": "digital-out", "wokwi": "ledIn3:A"},
+         {"pin": "IN4", "board": "D25", "config": "PIN_MOTOR_IN4", "kind": "digital-out", "wokwi": "ledIn4:A"},
+         {"pin": "ENB", "board": "D6", "config": "PIN_MOTOR_ENB", "kind": "pwm", "note": "right speed", "wokwi": "ledEnb:A"},
+         {"pin": "OUT1 / OUT2", "to": "2 left DC motors"},
+         {"pin": "OUT3 / OUT4", "to": "2 right DC motors"},
+         {"pin": "motor supply", "power": "VBAT"},
+         {"pin": "GND", "power": "GND"}]},
+      {"id": "sevseg", "name": "7-segment display (fuel 1-3)", "evidence": "seen in the photos, on the breadboard",
+       "pins": [
+         {"pin": "a", "board": "D38", "config": "PIN_SEGMENT_A", "kind": "digital-out", "note": "220 Ω", "wokwi": "sevseg:A"},
+         {"pin": "b", "board": "D39", "config": "PIN_SEGMENT_B", "kind": "digital-out", "note": "220 Ω", "wokwi": "sevseg:B"},
+         {"pin": "c", "board": "D40", "config": "PIN_SEGMENT_C", "kind": "digital-out", "note": "220 Ω", "wokwi": "sevseg:C"},
+         {"pin": "d", "board": "D41", "config": "PIN_SEGMENT_D", "kind": "digital-out", "note": "220 Ω", "wokwi": "sevseg:D"},
+         {"pin": "e", "board": "D42", "config": "PIN_SEGMENT_E", "kind": "digital-out", "note": "220 Ω", "wokwi": "sevseg:E"},
+         {"pin": "f", "board": "D43", "config": "PIN_SEGMENT_F", "kind": "digital-out", "note": "220 Ω", "wokwi": "sevseg:F"},
+         {"pin": "g", "board": "D44", "config": "PIN_SEGMENT_G", "kind": "digital-out", "note": "220 Ω", "wokwi": "sevseg:G"},
+         {"pin": "common", "power": "GND"}]},
+      {"id": "serial", "name": "USB serial (commands, telemetry)", "evidence": "USB cable seen in the photos",
+       "pins": [
+         {"pin": "9600 baud", "board": "USB", "kind": "serial", "note": "F B L R S P"}]}
+    ],
+    "notes": [
+      "Power: VBAT is the battery pack beside the car. It feeds the L298N motor supply. The Mega is powered over USB or its VIN pin.",
+      "All grounds are joined: Mega, L298N, battery and every module.",
+      "D5 and D6 use Timer3 and Timer4. Timer5 belongs to the Servo library."
+    ]
+  },
+  "uno": {
+    "title": "Radio controller: Arduino Uno",
+    "board": "Arduino Uno",
+    "config": "firmware/uno_infotainment/config.h",
+    "left": [
+      {"id": "tft", "name": "2.4\" TFT touch screen (8-bit parallel)", "evidence": "seen in the photos, front",
+       "pins": [
+         {"pin": "LCD_D0", "board": "D8", "kind": "bus"},
+         {"pin": "LCD_D1", "board": "D9", "kind": "bus"},
+         {"pin": "LCD_D2", "board": "D2", "kind": "bus"},
+         {"pin": "LCD_D3", "board": "D3", "kind": "bus"},
+         {"pin": "LCD_D4", "board": "D4", "kind": "bus"},
+         {"pin": "LCD_D5", "board": "D5", "kind": "bus"},
+         {"pin": "LCD_D6 / touch XP", "board": "D6", "config": "PIN_TOUCH_XP", "kind": "bus"},
+         {"pin": "LCD_D7 / touch YM", "board": "D7", "config": "PIN_TOUCH_YM", "kind": "bus"},
+         {"pin": "LCD_RD", "board": "A0", "kind": "digital-out"},
+         {"pin": "LCD_WR / touch YP", "board": "A1", "config": "PIN_TOUCH_YP", "kind": "digital-out"},
+         {"pin": "LCD_RS / touch XM", "board": "A2", "config": "PIN_TOUCH_XM", "kind": "digital-out"},
+         {"pin": "LCD_CS", "board": "A3", "kind": "digital-out"},
+         {"pin": "LCD_RST", "board": "A4", "kind": "digital-out", "note": "so A4 is not free for I2C"},
+         {"pin": "5V", "power": "5V"},
+         {"pin": "3.3V", "power": "3.3V"},
+         {"pin": "GND", "power": "GND"}]}
+    ],
+    "right": [
+      {"id": "tea5767", "name": "TEA5767 FM radio module", "evidence": "FM tuner on software I2C",
+       "pins": [
+         {"pin": "SDA", "board": "D10", "config": "PIN_RADIO_SDA", "kind": "i2c", "note": "software I2C"},
+         {"pin": "SCL", "board": "D11", "config": "PIN_RADIO_SCL", "kind": "i2c", "note": "software I2C"},
+         {"pin": "VCC", "power": "5V"},
+         {"pin": "GND", "power": "GND"},
+         {"pin": "ANT", "to": "telescopic antenna"},
+         {"pin": "L / R out", "to": "amplifier input"}]},
+      {"id": "amp", "name": "Audio amplifier (PAM8403 class)", "evidence": "drives the speaker",
+       "pins": [
+         {"pin": "L / R in", "to": "TEA5767 L / R out"},
+         {"pin": "5V", "power": "5V"},
+         {"pin": "GND", "power": "GND"},
+         {"pin": "OUT", "to": "speaker"}]}
+    ],
+    "notes": [
+      "The display pins are fixed by the MCUFRIEND_kbv library. The touch panel shares four of them.",
+      "A4 is the display reset line, so the hardware I2C pins (A4, A5) cannot be used. I2C is done in software on D10 and D11.",
+      "The Uno and the Mega are not connected to each other. They only share ground."
+    ]
+  },
+  "uno_wokwi": {
+    "_comment": "Pins of the WOKWI_SIM build of the Uno sketch only. Not the real car.",
+    "config": "firmware/uno_infotainment/config.h",
+    "pins": [
+      {"board": "D10", "config": "PIN_SIM_TFT_CS", "wokwi": "lcd:CS"},
+      {"board": "D9", "config": "PIN_SIM_TFT_DC", "wokwi": "lcd:D/C"},
+      {"board": "D8", "config": "PIN_SIM_TFT_RST", "wokwi": "lcd:RST"},
+      {"board": "D11", "wokwi": "lcd:MOSI"},
+      {"board": "D13", "wokwi": "lcd:SCK"},
+      {"board": "D2", "config": "PIN_SIM_BUTTONS[0]", "wokwi": "btnPlay:1.l"},
+      {"board": "D3", "config": "PIN_SIM_BUTTONS[1]", "wokwi": "btnStop:1.l"},
+      {"board": "D4", "config": "PIN_SIM_BUTTONS[2]", "wokwi": "btnDown:1.l"},
+      {"board": "D5", "config": "PIN_SIM_BUTTONS[3]", "wokwi": "btnUp:1.l"},
+      {"board": "A4", "config": "PIN_RADIO_SDA", "wokwi": "logic:D0"},
+      {"board": "A5", "config": "PIN_RADIO_SCL", "wokwi": "logic:D1"}
+    ]
+  }
+}

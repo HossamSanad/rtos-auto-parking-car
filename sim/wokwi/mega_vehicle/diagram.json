@@ -1,0 +1,479 @@
+{
+  "version": 1,
+  "author": "RTOS auto-parking car",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "sonarFront",
+      "top": -260,
+      "left": -40,
+      "attrs": {
+        "distance": "150"
+      }
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "sonarRear",
+      "top": -260,
+      "left": 160,
+      "attrs": {
+        "distance": "150"
+      }
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "sonarLeft",
+      "top": -260,
+      "left": 360,
+      "attrs": {
+        "distance": "150"
+      }
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "sonarRight",
+      "top": -260,
+      "left": 560,
+      "attrs": {
+        "distance": "15"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo",
+      "top": 260,
+      "left": -40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potRain",
+      "top": 260,
+      "left": 200,
+      "attrs": {
+        "value": "1000"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potWater",
+      "top": 260,
+      "left": 320,
+      "attrs": {
+        "value": "400"
+      }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg",
+      "top": 250,
+      "left": 460,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 60,
+      "left": 520,
+      "attrs": {
+        "channelNames": "ENA,ENB,IN1,IN2,IN3,IN4,SERVO,TRIG_FRONT"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledEna",
+      "top": -110,
+      "left": 440,
+      "attrs": {
+        "color": "orange",
+        "label": "ENA"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledIn1",
+      "top": -110,
+      "left": 480,
+      "attrs": {
+        "color": "blue",
+        "label": "IN1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledIn2",
+      "top": -110,
+      "left": 520,
+      "attrs": {
+        "color": "blue",
+        "label": "IN2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledIn3",
+      "top": -110,
+      "left": 560,
+      "attrs": {
+        "color": "blue",
+        "label": "IN3"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledIn4",
+      "top": -110,
+      "left": 600,
+      "attrs": {
+        "color": "blue",
+        "label": "IN4"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledEnb",
+      "top": -110,
+      "left": 640,
+      "attrs": {
+        "color": "orange",
+        "label": "ENB"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "mega:30",
+      "sonarFront:TRIG",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:2",
+      "sonarFront:ECHO",
+      "#2e7d32",
+      []
+    ],
+    [
+      "mega:31",
+      "sonarRear:TRIG",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:3",
+      "sonarRear:ECHO",
+      "#2e7d32",
+      []
+    ],
+    [
+      "mega:32",
+      "sonarLeft:TRIG",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:18",
+      "sonarLeft:ECHO",
+      "#2e7d32",
+      []
+    ],
+    [
+      "mega:33",
+      "sonarRight:TRIG",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:19",
+      "sonarRight:ECHO",
+      "#2e7d32",
+      []
+    ],
+    [
+      "mega:9",
+      "servo:PWM",
+      "#e65100",
+      []
+    ],
+    [
+      "mega:A0",
+      "potRain:SIG",
+      "#6a1b9a",
+      []
+    ],
+    [
+      "mega:A1",
+      "potWater:SIG",
+      "#6a1b9a",
+      []
+    ],
+    [
+      "mega:5",
+      "ledEna:A",
+      "#e65100",
+      []
+    ],
+    [
+      "mega:22",
+      "ledIn1:A",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:23",
+      "ledIn2:A",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:24",
+      "ledIn3:A",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:25",
+      "ledIn4:A",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:6",
+      "ledEnb:A",
+      "#e65100",
+      []
+    ],
+    [
+      "mega:38",
+      "sevseg:A",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:39",
+      "sevseg:B",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:40",
+      "sevseg:C",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:41",
+      "sevseg:D",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:42",
+      "sevseg:E",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:43",
+      "sevseg:F",
+      "#1565c0",
+      []
+    ],
+    [
+      "mega:44",
+      "sevseg:G",
+      "#1565c0",
+      []
+    ],
+    [
+      "sonarFront:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "sonarFront:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sonarRear:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "sonarRear:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sonarLeft:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "sonarLeft:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sonarRight:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "sonarRight:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "servo:V+",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "servo:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "potRain:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "potRain:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "potWater:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "potWater:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "sevseg:COM",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "ledEna:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ledIn1:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ledIn2:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ledIn3:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ledIn4:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ledEnb:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:5",
+      "logic:D0",
+      "gray",
+      []
+    ],
+    [
+      "mega:6",
+      "logic:D1",
+      "gray",
+      []
+    ],
+    [
+      "mega:22",
+      "logic:D2",
+      "gray",
+      []
+    ],
+    [
+      "mega:23",
+      "logic:D3",
+      "gray",
+      []
+    ],
+    [
+      "mega:24",
+      "logic:D4",
+      "gray",
+      []
+    ],
+    [
+      "mega:25",
+      "logic:D5",
+      "gray",
+      []
+    ],
+    [
+      "mega:9",
+      "logic:D6",
+      "gray",
+      []
+    ],
+    [
+      "mega:30",
+      "logic:D7",
+      "gray",
+      []
+    ],
+    [
+      "logic:GND",
+      "mega:GND.3",
+      "black",
+      []
+    ]
+  ]
+}

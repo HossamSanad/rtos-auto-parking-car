@@ -1,0 +1,154 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1440' height='694' viewBox='0 0 1440 694'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='40' y='36' font-size='22' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Radio controller: Arduino Uno</text>
+<text x='40' y='60' font-size='13' text-anchor='start' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Block-level wiring of the firmware in this repository.</text>
+<rect x='580' y='86' width='280' height='470' rx='10' fill='#e3f2fd' stroke='#0d47a1' stroke-width='2'/>
+<text x='720.0' y='112' font-size='16' text-anchor='middle' fill='#0d47a1' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Arduino Uno</text>
+<rect x='40' y='86' width='300' height='470' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='40' y='86' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='52' y='105' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>2.4&quot; TFT touch screen (8-bit parallel)</text>
+<text x='52' y='122' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>seen in the photos, front</text>
+<text x='330' y='151.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_D0</text>
+<circle cx='340' cy='147.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='147.0' x2='580' y2='147.0' stroke='#546e7a' stroke-width='2.5'/>
+<text x='330' y='177.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_D1</text>
+<circle cx='340' cy='173.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='173.0' x2='580' y2='173.0' stroke='#546e7a' stroke-width='2.5'/>
+<text x='330' y='203.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_D2</text>
+<circle cx='340' cy='199.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='199.0' x2='580' y2='199.0' stroke='#546e7a' stroke-width='2.5'/>
+<text x='330' y='229.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_D3</text>
+<circle cx='340' cy='225.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='225.0' x2='580' y2='225.0' stroke='#546e7a' stroke-width='2.5'/>
+<text x='330' y='255.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_D4</text>
+<circle cx='340' cy='251.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='251.0' x2='580' y2='251.0' stroke='#546e7a' stroke-width='2.5'/>
+<text x='330' y='281.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_D5</text>
+<circle cx='340' cy='277.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='277.0' x2='580' y2='277.0' stroke='#546e7a' stroke-width='2.5'/>
+<text x='330' y='307.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_D6 / touch XP</text>
+<circle cx='340' cy='303.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='303.0' x2='580' y2='303.0' stroke='#546e7a' stroke-width='2.5'/>
+<text x='330' y='333.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_D7 / touch YM</text>
+<circle cx='340' cy='329.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='329.0' x2='580' y2='329.0' stroke='#546e7a' stroke-width='2.5'/>
+<text x='330' y='359.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_RD</text>
+<circle cx='340' cy='355.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='355.0' x2='580' y2='355.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='330' y='385.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_WR / touch YP</text>
+<circle cx='340' cy='381.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='381.0' x2='580' y2='381.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='330' y='411.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_RS / touch XM</text>
+<circle cx='340' cy='407.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='407.0' x2='580' y2='407.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='330' y='437.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_CS</text>
+<circle cx='340' cy='433.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='433.0' x2='580' y2='433.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='330' y='463.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>LCD_RST</text>
+<circle cx='340' cy='459.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='459.0' x2='580' y2='459.0' stroke='#1565c0' stroke-width='2.5'/>
+<text x='460.0' y='450.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>so A4 is not free for I2C</text>
+<text x='330' y='489.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<circle cx='340' cy='485.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='485.0' x2='366' y2='485.0' stroke='#c62828' stroke-width='2'/>
+<rect x='366' y='476.0' width='28' height='18' rx='4' fill='#c62828'/><text x='380.0' y='489.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<text x='330' y='515.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>3.3V</text>
+<circle cx='340' cy='511.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='511.0' x2='366' y2='511.0' stroke='#ad1457' stroke-width='2'/>
+<rect x='366' y='502.0' width='44' height='18' rx='4' fill='#ad1457'/><text x='388.0' y='515.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>3.3V</text>
+<text x='330' y='541.5' font-size='13' text-anchor='end' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<circle cx='340' cy='537.0' r='3.5' fill='#37474f'/>
+<line x1='340' y1='537.0' x2='366' y2='537.0' stroke='#212121' stroke-width='2'/>
+<rect x='366' y='528.0' width='36' height='18' rx='4' fill='#212121'/><text x='384.0' y='541.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<rect x='1100' y='86' width='300' height='210' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='1100' y='86' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='1112' y='105' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>TEA5767 FM radio module</text>
+<text x='1112' y='122' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>FM tuner on software I2C</text>
+<text x='1110' y='151.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>SDA</text>
+<circle cx='1100' cy='147.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='147.0' x2='860' y2='147.0' stroke='#00838f' stroke-width='2.5'/>
+<text x='980.0' y='138.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>software I2C</text>
+<text x='1110' y='177.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>SCL</text>
+<circle cx='1100' cy='173.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='173.0' x2='860' y2='173.0' stroke='#00838f' stroke-width='2.5'/>
+<text x='980.0' y='164.0' font-size='10.5' text-anchor='middle' fill='#455a64' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>software I2C</text>
+<text x='1110' y='203.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>VCC</text>
+<circle cx='1100' cy='199.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='199.0' x2='1074' y2='199.0' stroke='#c62828' stroke-width='2'/>
+<rect x='1046' y='190.0' width='28' height='18' rx='4' fill='#c62828'/><text x='1060.0' y='203.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<text x='1110' y='229.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<circle cx='1100' cy='225.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='225.0' x2='1074' y2='225.0' stroke='#212121' stroke-width='2'/>
+<rect x='1038' y='216.0' width='36' height='18' rx='4' fill='#212121'/><text x='1056.0' y='229.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<text x='1110' y='255.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>ANT</text>
+<circle cx='1100' cy='251.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='251.0' x2='1074' y2='251.0' stroke='#78909c' stroke-width='2' stroke-dasharray='5 3'/>
+<text x='1068' y='255.5' font-size='12' text-anchor='end' fill='#37474f' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>telescopic antenna</text>
+<text x='1110' y='281.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>L / R out</text>
+<circle cx='1100' cy='277.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='277.0' x2='1074' y2='277.0' stroke='#78909c' stroke-width='2' stroke-dasharray='5 3'/>
+<text x='1068' y='281.5' font-size='12' text-anchor='end' fill='#37474f' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>amplifier input</text>
+<rect x='1100' y='314' width='300' height='158' rx='8' fill='#fafafa' stroke='#37474f' stroke-width='1.5'/>
+<rect x='1100' y='314' width='300' height='46' rx='8' fill='#eceff1'/>
+<text x='1112' y='333' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Audio amplifier (PAM8403 class)</text>
+<text x='1112' y='350' font-size='11' text-anchor='start' fill='#546e7a' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>drives the speaker</text>
+<text x='1110' y='379.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>L / R in</text>
+<circle cx='1100' cy='375.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='375.0' x2='1074' y2='375.0' stroke='#78909c' stroke-width='2' stroke-dasharray='5 3'/>
+<text x='1068' y='379.5' font-size='12' text-anchor='end' fill='#37474f' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>TEA5767 L / R out</text>
+<text x='1110' y='405.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<circle cx='1100' cy='401.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='401.0' x2='1074' y2='401.0' stroke='#c62828' stroke-width='2'/>
+<rect x='1046' y='392.0' width='28' height='18' rx='4' fill='#c62828'/><text x='1060.0' y='405.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<text x='1110' y='431.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<circle cx='1100' cy='427.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='427.0' x2='1074' y2='427.0' stroke='#212121' stroke-width='2'/>
+<rect x='1038' y='418.0' width='36' height='18' rx='4' fill='#212121'/><text x='1056.0' y='431.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<text x='1110' y='457.5' font-size='13' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>OUT</text>
+<circle cx='1100' cy='453.0' r='3.5' fill='#37474f'/>
+<line x1='1100' y1='453.0' x2='1074' y2='453.0' stroke='#78909c' stroke-width='2' stroke-dasharray='5 3'/>
+<text x='1068' y='457.5' font-size='12' text-anchor='end' fill='#37474f' font-weight='normal' font-style='italic' font-family='Helvetica, Arial, sans-serif'>speaker</text>
+<circle cx='580' cy='147.0' r='4' fill='#546e7a'/>
+<text x='590' y='151.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D8</text>
+<circle cx='580' cy='173.0' r='4' fill='#546e7a'/>
+<text x='590' y='177.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D9</text>
+<circle cx='580' cy='199.0' r='4' fill='#546e7a'/>
+<text x='590' y='203.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D2</text>
+<circle cx='580' cy='225.0' r='4' fill='#546e7a'/>
+<text x='590' y='229.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D3</text>
+<circle cx='580' cy='251.0' r='4' fill='#546e7a'/>
+<text x='590' y='255.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D4</text>
+<circle cx='580' cy='277.0' r='4' fill='#546e7a'/>
+<text x='590' y='281.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D5</text>
+<circle cx='580' cy='303.0' r='4' fill='#546e7a'/>
+<text x='590' y='307.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D6</text>
+<circle cx='580' cy='329.0' r='4' fill='#546e7a'/>
+<text x='590' y='333.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D7</text>
+<circle cx='580' cy='355.0' r='4' fill='#1565c0'/>
+<text x='590' y='359.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>A0</text>
+<circle cx='580' cy='381.0' r='4' fill='#1565c0'/>
+<text x='590' y='385.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>A1</text>
+<circle cx='580' cy='407.0' r='4' fill='#1565c0'/>
+<text x='590' y='411.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>A2</text>
+<circle cx='580' cy='433.0' r='4' fill='#1565c0'/>
+<text x='590' y='437.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>A3</text>
+<circle cx='580' cy='459.0' r='4' fill='#1565c0'/>
+<text x='590' y='463.5' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>A4</text>
+<circle cx='860' cy='147.0' r='4' fill='#00838f'/>
+<text x='850' y='151.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D10</text>
+<circle cx='860' cy='173.0' r='4' fill='#00838f'/>
+<text x='850' y='177.5' font-size='13' text-anchor='end' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>D11</text>
+<text x='40' y='596' font-size='13' text-anchor='start' fill='#111' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>Wire colours</text>
+<line x1='140' y1='592' x2='170' y2='592' stroke='#1565c0' stroke-width='3'/>
+<text x='176' y='596' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>digital output</text>
+<line x1='288' y1='592' x2='318' y2='592' stroke='#00838f' stroke-width='3'/>
+<text x='324' y='596' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>I2C (software)</text>
+<line x1='436' y1='592' x2='466' y2='592' stroke='#546e7a' stroke-width='3'/>
+<text x='472' y='596' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>parallel display bus</text>
+<rect x='626' y='583' width='28' height='18' rx='4' fill='#c62828'/><text x='640.0' y='596.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>5V</text>
+<rect x='660' y='583' width='36' height='18' rx='4' fill='#212121'/><text x='678.0' y='596.5' font-size='12' text-anchor='middle' fill='#fff' font-weight='bold' font-style='normal' font-family='Helvetica, Arial, sans-serif'>GND</text>
+<text x='704' y='596' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>power flags: join all pins with the same flag</text>
+<text x='40' y='624' font-size='12.5' text-anchor='start' fill='#263238' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>• The display pins are fixed by the MCUFRIEND_kbv library. The touch panel shares four of them.</text>
+<text x='40' y='644' font-size='12.5' text-anchor='start' fill='#263238' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>• A4 is the display reset line, so the hardware I2C pins (A4, A5) cannot be used. I2C is done in software on D10 and D11.</text>
+<text x='40' y='664' font-size='12.5' text-anchor='start' fill='#263238' font-weight='normal' font-style='normal' font-family='Helvetica, Arial, sans-serif'>• The Uno and the Mega are not connected to each other. They only share ground.</text>
+</svg>

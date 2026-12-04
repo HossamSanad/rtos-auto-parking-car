@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "author": "RTOS auto-parking car",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ili9341",
+      "id": "lcd",
+      "top": -420,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 20,
+      "left": 360,
+      "attrs": {
+        "channelNames": "SDA,SCL,D2,D3,D4,D5,D6,D7"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnPlay",
+      "top": 240,
+      "left": 20,
+      "attrs": {
+        "color": "blue",
+        "label": "play",
+        "key": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnStop",
+      "top": 240,
+      "left": 110,
+      "attrs": {
+        "color": "blue",
+        "label": "stop",
+        "key": "2"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnDown",
+      "top": 240,
+      "left": 200,
+      "attrs": {
+        "color": "blue",
+        "label": "-",
+        "key": "3"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnUp",
+      "top": 240,
+      "left": 290,
+      "attrs": {
+        "color": "blue",
+        "label": "+",
+        "key": "4"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "uno:10",
+      "lcd:CS",
+      "green",
+      []
+    ],
+    [
+      "uno:9",
+      "lcd:D/C",
+      "green",
+      []
+    ],
+    [
+      "uno:8",
+      "lcd:RST",
+      "green",
+      []
+    ],
+    [
+      "uno:11",
+      "lcd:MOSI",
+      "green",
+      []
+    ],
+    [
+      "uno:13",
+      "lcd:SCK",
+      "green",
+      []
+    ],
+    [
+      "uno:2",
+      "btnPlay:1.l",
+      "green",
+      []
+    ],
+    [
+      "uno:3",
+      "btnStop:1.l",
+      "green",
+      []
+    ],
+    [
+      "uno:4",
+      "btnDown:1.l",
+      "green",
+      []
+    ],
+    [
+      "uno:5",
+      "btnUp:1.l",
+      "green",
+      []
+    ],
+    [
+      "uno:A4",
+      "logic:D0",
+      "green",
+      []
+    ],
+    [
+      "uno:A5",
+      "logic:D1",
+      "green",
+      []
+    ],
+    [
+      "lcd:MISO",
+      "uno:12",
+      "green",
+      []
+    ],
+    [
+      "lcd:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "lcd:LED",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "lcd:GND",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "logic:GND",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btnPlay:2.l",
+      "uno:GND.3",
+      "black",
+      []
+    ],
+    [
+      "btnStop:2.l",
+      "uno:GND.3",
+      "black",
+      []
+    ],
+    [
+      "btnDown:2.l",
+      "uno:GND.3",
+      "black",
+      []
+    ],
+    [
+      "btnUp:2.l",
+      "uno:GND.3",
+      "black",
+      []
+    ]
+  ]
+}

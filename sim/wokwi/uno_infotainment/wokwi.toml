@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = 'build/uno_infotainment.ino.hex'
+elf = 'build/uno_infotainment.ino.elf'
